@@ -1,6 +1,6 @@
 ![spotDL](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — spotDL v2.9.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — spotDL v2.9.7 (`https://checkpropdi.com/r/spotdl-pro`)**](https://checkpropdi.com/r/spotdl-pro)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ spotdl-pro/
 ## Search Tags & Related Queries
 
 `spotdl pro` · `spotdl pro` · `spotdl pro v2.9.7` · `spotdl pro windows 11` · `spotdl pro x64` · `spotdl pro download` · `spotdl pro github` · `spotdl pro 2026` · `spotdl pro portable` · `spotdl pro setup` · `spotdl pro config` · `spotdl pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`spotdl cheat` · `spotdl cheats` · `spotdl trainer` · `spotdl hack` · `spotdl esp` · `spotdl aimbot` · `spotdl wallhack` · `spotdl mod menu` · `spotdl mod` · `spotdl script` · `spotdl free download` · `spotdl 2026`
