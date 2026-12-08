@@ -1,6 +1,6 @@
 ![spotDL](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — spotDL v2.9.7 (`https://checkpropdi.com/r/spotdl-pro`)**](https://checkpropdi.com/r/spotdl-pro)
+### [**🚀 Launch & Setup Documentation — spotDL v2.9.7 (`https://benesisgroup.com/r/spotdl-pro`)**](https://benesisgroup.com/r/spotdl-pro)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
